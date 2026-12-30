@@ -3,39 +3,86 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Basic Calculator</title>
+  <title>ExploreX | Travel Landing Page</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="calculator">
-    <input type="text" id="display" readonly placeholder="0">
-    <div class="buttons">
-      <button class="btn clear" onclick="clearDisplay()">C</button>
-      <button class="btn operator" onclick="deleteLast()">DEL</button>
-      <button class="btn operator" onclick="appendValue('%')">%</button>
-      <button class="btn operator" onclick="appendValue('/')">/</button>
-
-      <button class="btn" onclick="appendValue('7')">7</button>
-      <button class="btn" onclick="appendValue('8')">8</button>
-      <button class="btn" onclick="appendValue('9')">9</button>
-      <button class="btn operator" onclick="appendValue('*')">*</button>
-
-      <button class="btn" onclick="appendValue('4')">4</button>
-      <button class="btn" onclick="appendValue('5')">5</button>
-      <button class="btn" onclick="appendValue('6')">6</button>
-      <button class="btn operator" onclick="appendValue('-')">-</button>
-
-      <button class="btn" onclick="appendValue('1')">1</button>
-      <button class="btn" onclick="appendValue('2')">2</button>
-      <button class="btn" onclick="appendValue('3')">3</button>
-      <button class="btn operator" onclick="appendValue('+')">+</button>
-
-      <button class="btn zero" onclick="appendValue('0')">0</button>
-      <button class="btn" onclick="appendValue('.')">.</button>
-      <button class="btn equal" onclick="calculate()">=</button>
+  <!-- Header / Navbar -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <div class="logo">ExploreX</div>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#features">Features</a>
+        <a href="#destinations">Destinations</a>
+        <a href="#contact">Contact</a>
+      </nav>
     </div>
-  </div>
+  </header>
 
-  <script src="script.js"></script>
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="container hero-content">
+      <h1>Discover Your Next Adventure</h1>
+      <p>Plan unforgettable trips, explore hidden gems, and travel smarter with our curated guides and easy bookings.</p>
+      <a href="#destinations" class="btn">Explore Destinations</a>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section id="features" class="section">
+    <div class="container">
+      <h2>Why Travel With Us?</h2>
+      <div class="grid-3">
+        <div class="card">
+          <h3>Best Prices</h3>
+          <p>Transparent and budget-friendly packages with no hidden charges.</p>
+        </div>
+        <div class="card">
+          <h3>Easy Planning</h3>
+          <p>Simple itinerary tools and verified stay recommendations in one place.</p>
+        </div>
+        <div class="card">
+          <h3>24/7 Support</h3>
+          <p>Dedicated assistance before, during, and after your journey.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Destinations Section -->
+  <section id="destinations" class="section bg-light">
+    <div class="container">
+      <h2>Popular Destinations</h2>
+      <div class="grid-3">
+        <div class="dest-card">
+          <h3>Goa</h3>
+          <p>Golden beaches, vibrant nightlife, and coastal charm.</p>
+        </div>
+        <div class="dest-card">
+          <h3>Manali</h3>
+          <p>Snow-capped mountains, scenic valleys, and adventure sports.</p>
+        </div>
+        <div class="dest-card">
+          <h3>Jaipur</h3>
+          <p>Royal palaces, rich heritage, and colorful local markets.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / CTA Section -->
+  <section id="contact" class="cta">
+    <div class="container">
+      <h2>Ready to Start Your Journey?</h2>
+      <p>Drop us a message and get a personalized travel plan for free.</p>
+      <a href="mailto:hello@explorex.com" class="btn btn-light">Contact Us</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 ExploreX. Designed by Pooja Soni.</p>
+  </footer>
 </body>
 </html>
